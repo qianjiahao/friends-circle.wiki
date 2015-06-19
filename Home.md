@@ -1,5 +1,9 @@
 Welcome to the friends-circle wiki!
 
+确保端口号不冲突
+- front-end port : 8080
+- back-end port  : 3000
+
 ##更新日志
 
 

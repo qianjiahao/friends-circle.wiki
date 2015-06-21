@@ -7,8 +7,19 @@ Welcome to the friends-circle wiki!
 ##更新日志
 
 #### 1.0.2 使用less替换、重构css , 使用gulp压缩合并js,编译压缩css [2015-06-21]
+---------
 
 #### 1.0.1 优化后端api [2015-06-19]
+
+    规范api返回信息的格式
+    {
+        'status' : {
+            'code' : xxx,
+            'message' : xxx
+        },
+        'data' : xxx
+    }
+---------
 
 #### 1.0.0 正式版 [2015-06-18]
 

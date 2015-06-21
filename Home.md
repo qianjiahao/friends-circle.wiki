@@ -6,6 +6,7 @@ Welcome to the friends-circle wiki!
 
 ##更新日志
 
+#### 1.0.2 使用less替换、重构css , 使用gulp压缩合并js,编译压缩css
 
 #### 1.0.1 优化后端api [2015-06-19]
 

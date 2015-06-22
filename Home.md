@@ -5,6 +5,7 @@ Welcome to the friends-circle wiki!
 - back-end port  : 3000
 
 ##更新日志
+#### 1.0.3 重构gulpfile , 现可配置路径 [2015-06-22]
 
 #### 1.0.2 使用less替换、重构css , 使用gulp压缩合并js,编译压缩css [2015-06-21]
 ---------
